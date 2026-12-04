@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pokédex · PokeAPI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Pokédex</h1>
+  <p>Datos en vivo desde pokeapi.co</p>
+</header>
+<main>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Buscar por nombre o número" aria-label="Buscar Pokémon">
+    <select id="type" aria-label="Filtrar por tipo"><option value="">Todos los tipos</option></select>
+  </div>
+  <div id="status" role="status">Cargando…</div>
+  <ul id="grid"></ul>
+  <div class="pager">
+    <button id="prev">Anterior</button><span id="pg"></span><button id="next">Siguiente</button>
+  </div>
+</main>
+<dialog id="dlg"><div class="d" id="detail"></div></dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
